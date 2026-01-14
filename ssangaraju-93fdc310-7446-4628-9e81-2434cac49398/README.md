@@ -668,7 +668,7 @@ Here are some ideas to make this project even better:
 ## Author
 
 **Sai Naveen Sangaraju**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: https://github.com/sainaveen25/Full-stack-Task-management-application/tree/main/ssangaraju-93fdc310-7446-4628-9e81-2434cac49398
 - Email: sainaveen7691@gmail.com
 
 ---
